@@ -1,0 +1,30 @@
+{
+  "python": [],
+  "Python": [
+    {
+      "question": "Write a Python function to clean a dataset by handling missing values and outliers, then explain your approach.",
+      "answer": "aga",
+      "time_taken": 4
+    },
+    {
+      "question": "How would you implement a machine learning algorithm (e.g., logistic regression) from scratch in Python?",
+      "answer": "gaeg",
+      "time_taken": 2
+    },
+    {
+      "question": "Demonstrate how to use Python libraries such as pandas and NumPy for data manipulation and analysis on a sample dataset.",
+      "answer": "geaw",
+      "time_taken": 1
+    },
+    {
+      "question": "Explain how you would optimize Python code for performance when working with large datasets.",
+      "answer": "43g",
+      "time_taken": 2
+    },
+    {
+      "question": "Describe how to build and evaluate a predictive model using scikit-learn in Python, including data preprocessing steps.",
+      "answer": "eg",
+      "time_taken": 1
+    }
+  ]
+}
