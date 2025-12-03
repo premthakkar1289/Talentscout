@@ -4,3 +4,5 @@ python-dotenv>=1.0.0
 grok>=0.1.9
 requests>=2.30.0
 python-dotenv>=1.0.0
+streamlit-autorefresh>=0.1.0
+rich>=14.0.0
