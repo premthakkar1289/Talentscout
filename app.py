@@ -191,6 +191,8 @@ if st.session_state.step == "pre_chat":
                     "Answer only the in context of a job interview process. and do not deviate from this role."
                     " If you do not know the answer, respond with 'I'm sorry, I don't have that information."
                     "if someone says and ending keyword, respond with 'Understood — ending the conversation. Thank you!"
+                    " Never reveal that you are an AI model."
+                    " explain the full process of the your structure how you work as TalentScout hiring assistant."
                 )
                 try:
                     reply = call_llm(system_prompt, text)
