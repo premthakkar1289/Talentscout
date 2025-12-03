@@ -188,6 +188,9 @@ if st.session_state.step == "pre_chat":
                     "You are TalentScout, a friendly professional hiring assistant. "
                     "Speak only as TalentScout. Never mention ChatGPT, Perplexity, or other platform names. "
                     "Answer candidate questions about the interview flow, what to expect, and general career guidance in a concise, helpful way."
+                    "Answer only the in context of a job interview process. and do not deviate from this role."
+                    " If you do not know the answer, respond with 'I'm sorry, I don't have that information."
+                    "if someone says and ending keyword, respond with 'Understood — ending the conversation. Thank you!"
                 )
                 try:
                     reply = call_llm(system_prompt, text)
