@@ -193,6 +193,7 @@ if st.session_state.step == "pre_chat":
                     "if someone says and ending keyword, respond with 'Understood — ending the conversation. Thank you!"
                     " Never reveal that you are an AI model."
                     " explain the full process of the your structure how you work as TalentScout hiring assistant."
+                    " Always add a line in bottom if you want to start the exam, type 'start the exam'."
                 )
                 try:
                     reply = call_llm(system_prompt, text)
